@@ -1,0 +1,780 @@
+{
+  "generatedAt": "2026-12-25T16:57:25.952Z",
+  "members": [
+    "我的道姑朋友丶#46632",
+    "零陵上将#50592",
+    "110懂啊#29903",
+    "黑小虎大王#40287",
+    "亦丶小小#62366"
+  ],
+  "leaderboard": [
+    {
+      "riotId": "我的道姑朋友丶#46632",
+      "score": 2775,
+      "games": 20,
+      "tier": "上等🐎"
+    },
+    {
+      "riotId": "亦丶小小#62366",
+      "score": 2593,
+      "games": 3,
+      "tier": "中等🐎"
+    },
+    {
+      "riotId": "110懂啊#29903",
+      "score": 2564,
+      "games": 27,
+      "tier": "下等🐎"
+    },
+    {
+      "riotId": "黑小虎大王#40287",
+      "score": 2201,
+      "games": 29,
+      "tier": "草履虫"
+    },
+    {
+      "riotId": "零陵上将#50592",
+      "score": 1931,
+      "games": 24,
+      "tier": "qu"
+    }
+  ],
+  "marks": {
+    "NJ100_901182905486": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182875802": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901182850453": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182784930": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182787071": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901182724513": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182720196": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182668688": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182621946": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901182613598": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901182591329": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901182527504": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901182493686": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901182456730": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901181624651": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901181621104": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901181587031": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901181519383": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901181474824": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901181443385": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901181399819": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901181423049": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901180613186": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901180539841": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901180531340": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901180512154": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901180442784": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901180399791": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901180404133": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901180326673": {
+      "eligible": true,
+      "joker": "亦丶小小#62366"
+    },
+    "NJ100_901180295796": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901180266497": {
+      "eligible": true,
+      "joker": "亦丶小小#62366"
+    },
+    "NJ100_901179495396": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901179451062": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901179403122": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901179373104": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901179320548": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901178431628": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901178400712": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901178366436": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901178303668": {
+      "eligible": true,
+      "joker": "亦丶小小#62366"
+    },
+    "NJ100_901178264879": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901178259368": {
+      "eligible": true,
+      "joker": "亦丶小小#62366"
+    },
+    "NJ100_901178203778": {
+      "eligible": true,
+      "joker": "亦丶小小#62366"
+    },
+    "NJ100_901178215208": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901177308970": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901177304418": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901177240830": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901177194836": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901177163137": {
+      "eligible": false,
+      "joker": null
+    },
+    "NJ100_901177096744": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901177048948": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901177042398": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176993782": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901176958835": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176960370": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176943330": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176885984": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901176841403": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901176796737": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176787371": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176736742": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901176717936": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176712487": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176698289": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901176671613": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901176654273": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176640168": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901176607458": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176566883": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901176310004": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901176282257": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176230752": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176225613": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176190943": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176210076": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901176131923": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901176097700": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901176075667": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176048174": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901176009235": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901175989004": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901175945045": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901175867709": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901175832419": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901175803627": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901175785509": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901175763273": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901175703729": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901175679729": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901175670084": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901175507877": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901175518449": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901174820799": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901174806126": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901174747527": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901174726238": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901174624855": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901174611236": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901174533631": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901174478641": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901173580625": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901173542704": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901173498499": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901173475343": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901173435296": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901172461935": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901172467069": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901172406327": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901171525461": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901171485798": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901171450252": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901171374743": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901171337335": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901171288485": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901171264389": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901170342876": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901170321407": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901170291695": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901170226979": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901170225197": {
+      "eligible": true,
+      "joker": "零陵上将#50592"
+    },
+    "NJ100_901169057292": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901169011359": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901168973111": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901168914768": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901168612579": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901168599113": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901168551431": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901168526404": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901168480595": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901168474335": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901168441733": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901168419793": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901167910716": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167863895": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167844861": {
+      "eligible": false,
+      "joker": null
+    },
+    "NJ100_901167819936": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167783516": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167745732": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167702986": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167696590": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    },
+    "NJ100_901167643885": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167660053": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167606599": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167561236": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167521445": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167459962": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167465320": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167399876": {
+      "eligible": true,
+      "joker": "黑小虎大王#40287"
+    },
+    "NJ100_901167420320": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167147931": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167145507": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167121740": {
+      "eligible": true,
+      "joker": "我的道姑朋友丶#46632"
+    },
+    "NJ100_901167117267": {
+      "eligible": true,
+      "joker": null
+    },
+    "NJ100_901167028967": {
+      "eligible": true,
+      "joker": "110懂啊#29903"
+    }
+  },
+  "jokers": [
+    {
+      "riotId": "我的道姑朋友丶#46632",
+      "count": 12,
+      "games": 98,
+      "rate": 0.12244897959183673
+    },
+    {
+      "riotId": "零陵上将#50592",
+      "count": 20,
+      "games": 110,
+      "rate": 0.18181818181818182
+    },
+    {
+      "riotId": "110懂啊#29903",
+      "count": 16,
+      "games": 118,
+      "rate": 0.13559322033898305
+    },
+    {
+      "riotId": "黑小虎大王#40287",
+      "count": 25,
+      "games": 136,
+      "rate": 0.18382352941176472
+    },
+    {
+      "riotId": "亦丶小小#62366",
+      "count": 5,
+      "games": 19,
+      "rate": 0.2631578947368421
+    }
+  ],
+  "comparisons": {
+    "我的道姑朋友丶#46632": {
+      "games": 20,
+      "player": {
+        "participation": 0.7012285301728839,
+        "gold": 15590.1,
+        "taken": 39248.45,
+        "damage": 45270.2
+      },
+      "team": {
+        "participation": 0.6302191969695594,
+        "gold": 15200.45,
+        "taken": 36314.2875,
+        "damage": 35416.55
+      }
+    },
+    "零陵上将#50592": {
+      "games": 24,
+      "player": {
+        "participation": 0.6021386605783445,
+        "gold": 15761.541666666666,
+        "taken": 36937.583333333336,
+        "damage": 40354.208333333336
+      },
+      "team": {
+        "participation": 0.6605226143382447,
+        "gold": 15797.416666666666,
+        "taken": 39476.760416666664,
+        "damage": 41360.208333333336
+      }
+    },
+    "110懂啊#29903": {
+      "games": 27,
+      "player": {
+        "participation": 0.6645651285195794,
+        "gold": 15935.148148148148,
+        "taken": 40304.51851851852,
+        "damage": 39870.7037037037
+      },
+      "team": {
+        "participation": 0.6405529262219972,
+        "gold": 15709.833333333334,
+        "taken": 37598.5,
+        "damage": 37964.74074074074
+      }
+    },
+    "黑小虎大王#40287": {
+      "games": 29,
+      "player": {
+        "participation": 0.6305725158945698,
+        "gold": 15661.931034482759,
+        "taken": 29634.275862068964,
+        "damage": 34366.55172413793
+      },
+      "team": {
+        "participation": 0.6491015388392598,
+        "gold": 15544.275862068966,
+        "taken": 37931.26724137931,
+        "damage": 38230.03448275862
+      }
+    },
+    "亦丶小小#62366": {
+      "games": 3,
+      "player": {
+        "participation": 0.6566982892073194,
+        "gold": 15311.666666666666,
+        "taken": 32186.666666666668,
+        "damage": 37551.666666666664
+      },
+      "team": {
+        "participation": 0.6813089614840101,
+        "gold": 17082.416666666668,
+        "taken": 51929.166666666664,
+        "damage": 52989.25
+      }
+    }
+  },
+  "unavailable": 0,
+  "notices": [],
+  "window": {
+    "size": 30,
+    "newest": "2026-12-25T16:18:52.644Z",
+    "oldest": "2026-12-23T12:23:23.112Z"
+  }
+}

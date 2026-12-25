@@ -1,62 +1,57 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <link rel="icon" href="/Joker/logo.png">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>谁是小丑</title>
-  <script type="module" crossorigin src="/Joker/assets/index-3960a90f.js"></script>
-  <link rel="stylesheet" href="/Joker/assets/index-e0182f4b.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="match-review-mode" content="static">
+  <title>谁是蛆</title>
+  <link rel="icon" href="./public/logo.png">
+  <link rel="stylesheet" href="./styles.css">
 </head>
-
 <body>
-    <div id="app">
-        <div class="loading-box">
-            <img src="/Joker/logo.png" class="loading" alt="loading">
-        </div>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand"><img src="./public/logo.png" width="64" height="64" alt=""><h1>谁是蛆</h1></div>
+      
+    </header>
+
+    <div id="board-view">
+      <section class="glass leaderboard" aria-labelledby="leader-title">
+        <header class="panel-head">
+          <div><h2 id="leader-title">海斗排行榜</h2><p id="dataset-meta" class="lede">读取战绩中…</p></div>
+          
+        </header>
+        <p id="board-status" role="status" class="board-status" hidden></p>
+        <ul class="rank-list" id="rank-list"></ul>
+      </section>
+
+      <section class="glass radar-panel" aria-labelledby="radar-title">
+        <header class="panel-head">
+          <div><h2 id="radar-title">个人能力对比</h2><p class="lede" id="radar-summary">个人与同场队友场均对比</p></div>
+          <div class="radar-control"><label for="radar-player">查看玩家</label><select id="radar-player"></select></div>
+        </header>
+        <div id="radar-content"></div>
+      </section>
+
+      <section aria-labelledby="joker-title">
+        <header class="section-head"><h2 id="joker-title">小丑统计</h2><p class="lede">伤害和单局海斗分都垫底时才计入</p></header>
+        <div class="joker-grid" id="joker-grid"></div>
+      </section>
+
+      <section class="glass chart-panel" aria-labelledby="trend-title">
+        <header class="panel-head"><div><h2 id="trend-title">伤害趋势</h2><p class="lede" id="trend-summary">最近 15 把</p></div></header>
+        <div id="trend" class="trend"></div>
+      </section>
+
+      <section class="glass history-panel" aria-labelledby="history-title">
+        <header class="panel-head"><div><h2 id="history-title">历史伤害</h2><p id="history-count" class="lede"></p></div></header>
+        <div id="team-history"></div>
+      </section>
     </div>
+
     
+  </main>
+  <script src="./board.js" type="module"></script>
+  
 </body>
-<style>
-    html,
-    body,
-    #app {
-        height: 100%;
-        margin: 0px;
-        padding: 0px;
-    }
-
-    .loading-box {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        height: 100%;
-        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    }
-
-    .loading {
-        width: 80px;
-        height: 80px;
-        border-radius: 50%;
-        animation: rotateAndScale 2s ease-in-out infinite;
-        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
-    }
-
-    @keyframes rotateAndScale {
-        0% {
-            transform: rotate(0deg) scale(0.5);
-            opacity: 0.5;
-        }
-        50% {
-            transform: rotate(180deg) scale(1.2);
-            opacity: 1;
-        }
-        100% {
-            transform: rotate(360deg) scale(0.5);
-            opacity: 0.5;
-        }
-    }
-</style>
-
 </html>
